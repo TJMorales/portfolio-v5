@@ -8,6 +8,8 @@
   var userPaused = false;
   try { userPaused = localStorage.getItem('tjdc-reel') === 'paused'; } catch(e){}
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) userPaused = true;
+  /* data saver: show the poster frame instead of streaming the reel */
+  var c = navigator.connection; if (c && c.saveData) userPaused = true;
   function show(paused){
     btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
     icon.textContent = paused ? '▶' : '❚❚';
