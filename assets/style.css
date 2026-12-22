@@ -747,3 +747,13 @@ html.nav-open nav{transform:none;background:transparent;box-shadow:none;-webkit-
 .bigline em{color:inherit}
 .hmw .w.q.on{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.hmw .w.q{color:var(--ink)}}
+/* testimonial controls: small round arrows either side of the dots */
+.q-controls{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,28px);margin-top:clamp(20px,3vh,32px)}
+.q-controls .q-dots{margin-top:0}
+.q-arrow,.q-controls .q-arrow{position:static;transform:none;width:44px;height:44px;flex:none;border:1px solid var(--ink-30);border-radius:50%;background:transparent;transition:border-color .25s var(--ease),background-color .25s var(--ease)}
+.q-arrow:hover,.q-arrow:focus-visible{border-color:var(--ink);background:var(--ink-12)}
+.q-arrow:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;border-radius:50%}
+.q-arrow .chev,.q-arrow:hover .chev,.q-arrow:focus-visible .chev{--bw:2px;width:10px;height:10px;opacity:1;border-color:var(--ink);transition:none}
+.q-prev .chev,.q-prev:hover .chev{border-top:2px solid var(--ink);border-left:2px solid var(--ink);border-right:0;transform:translateX(2px) rotate(-45deg)}
+.q-next .chev,.q-next:hover .chev{border-top:2px solid var(--ink);border-right:2px solid var(--ink);border-left:0;transform:translateX(-2px) rotate(45deg)}
+@media(max-width:700px){.q-arrow,.q-controls .q-arrow{width:40px;height:40px}.q-arrow .chev{width:9px;height:9px}}
