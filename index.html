@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Tony Joe Design Co. · UX Design &amp; Games</title>
-<meta name="description" content="Austin-based UX designer and game developer. Research-driven UX, classroom games with a free playable lesson each, and Unreal Engine game development built with AI-assisted workflows." />
+<meta name="description" content="TJDC is an independent design and development studio in Austin: UX and web design, learning games for high school courses and 3D games in Unreal Engine, built with AI-assisted workflows." />
 <meta property="og:title" content="Tony Joe Design Co. · UX Design &amp; Games" />
 <meta property="og:description" content="Research-driven UX that makes complex information clear." />
 <meta property="og:image" content="https://static.wixstatic.com/media/a24d31_63116dfe57c8469b99cbf86d63484914~mv2.png" />
@@ -13,15 +13,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css?v=20261222g" />
-<link rel="stylesheet" href="assets/games.css?v=20261222e" />
-<script>document.documentElement.classList.add("loading");setTimeout(function(){document.documentElement.classList.remove("loading")},6000);</script>
+<link rel="stylesheet" href="assets/games.css?v=20261222p" />
 <script>try{var t=localStorage.getItem("tjm-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <script>try{var c=sessionStorage.getItem("tjm-xfade");if(c){document.documentElement.style.setProperty("--xfade",c);document.documentElement.classList.add("xfading");sessionStorage.removeItem("tjm-xfade")}}catch(e){}</script>
 <script>(function(){var m={"#games":"learning-games/","#gamedev":"game-development/","#shipped":"web-design/#shipped"};var t=m[location.hash];if(t)location.replace(t);})();</script>
 </head>
 <body>
 <a class="skiplink" href="#main">Skip to content</a>
-<div class="loadpct" id="loadpct" aria-hidden="true">0%</div>
 
 <div class="progress" aria-hidden="true"></div>
 <div class="rail" aria-hidden="true">Intro</div>
@@ -45,19 +43,27 @@
   </ul>
 </nav>
 
-<header class="hero" id="top"><span id="main"></span>
-  <span class="scrollcue">Scroll</span>
-  <h1 aria-label="Tony Joe, UX and games, Austin Texas">
-    <span class="row"><span data-shift="-1">Tony</span></span>
-    <span class="row offset"><span data-shift="1">Joe<span class="thin">&nbsp;&nbsp;UX&nbsp;+&nbsp;Games&nbsp;/&nbsp;ATX</span></span></span>
-  </h1>
-  <div class="meta">
-    <p><strong>I make complex things clear.</strong> I design websites for universities and nonprofits, build games for high school classrooms and develop 3D games in Unreal Engine. AI-assisted workflows let me ship all three faster.</p>
-    <div class="links">
-      <a href="#work">See the work &darr;</a>
-      <a href="learning-games/#the-games">Play a free lesson &rarr;</a>
+<header class="hero hero-reel" id="top"><span id="main"></span>
+  <div class="reel" aria-hidden="true">
+    <video class="reel-video" autoplay muted loop playsinline preload="auto" poster="assets/reel/reel-poster.jpg?v=4">
+      <source src="assets/reel/reel.mp4?v=4" type="video/mp4">
+    </video>
+    <div class="reel-shade"></div>
+  </div>
+  <div class="hero-inner">
+    <h1 aria-label="Tony Joe Design Co. UX and games, Austin, Texas">
+      <span class="row"><span class="mark-xl">TJDC</span></span>
+      <span class="row"><span class="thin">UX&nbsp;+&nbsp;Games&nbsp;/&nbsp;ATX</span></span>
+    </h1>
+    <div class="hero-copy">
+      <p><strong>TJDC is an independent design and development studio in Austin.</strong> I design websites for universities and nonprofits, build learning games for high school courses and develop 3D games in Unreal Engine, all with AI-assisted workflows so they ship faster.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="learning-games/#the-games">Play a free lesson</a>
+      </div>
     </div>
   </div>
+  <button class="reel-toggle" type="button" aria-pressed="false"><span class="rt-icon" aria-hidden="true">❚❚</span><span class="rt-text">Pause video</span></button>
 </header>
 
 <section class="teaser" id="work" data-rail="Web design">
@@ -212,8 +218,8 @@
 
 <a class="totop" id="totop" href="#top" aria-label="Back to top">&uarr;</a>
 <script src="assets/main.js?v=20261222g"></script>
-<script src="assets/vortex.js?v=1785817321"></script>
 <script src="assets/flowfield.js?v=1785801000" defer></script>
 <script src="assets/quotes.js" defer></script>
+<script src="assets/reel.js?v=5"></script>
 </body>
 </html>
