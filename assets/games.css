@@ -198,3 +198,7 @@ html.on-reel.nav-open .theme-toggle{filter:none}
 .gc-teks{margin-top:14px;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:var(--ink-60)}
 .gc-teks-tag{flex:none;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.16em;padding:3px 7px;border:1px solid var(--ink-30);border-radius:4px;color:var(--ink)}
 .hero-reel h1 .mark-xl{color:#F7F1E7}
+.tz-flip .tz-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+@media(max-width:900px){.tz-flip .tz-grid{grid-template-columns:1fr}}
+.tz-flip .tz-text .sec-head{font-size:clamp(24px,2.7vw,52px)}
+@media(max-width:900px){.tz-flip .tz-text .sec-head{font-size:clamp(30px,7vw,60px)}}
