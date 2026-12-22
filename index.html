@@ -12,11 +12,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=1785891675" />
-<link rel="stylesheet" href="assets/games.css?v=20261222c" />
+<link rel="stylesheet" href="assets/style.css?v=20261222f" />
+<link rel="stylesheet" href="assets/games.css?v=20261222e" />
 <script>document.documentElement.classList.add("loading");setTimeout(function(){document.documentElement.classList.remove("loading")},6000);</script>
 <script>try{var t=localStorage.getItem("tjm-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <script>try{var c=sessionStorage.getItem("tjm-xfade");if(c){document.documentElement.style.setProperty("--xfade",c);document.documentElement.classList.add("xfading");sessionStorage.removeItem("tjm-xfade")}}catch(e){}</script>
+<script>(function(){var m={"#games":"learning-games/","#gamedev":"game-development/","#shipped":"web-design/#shipped"};var t=m[location.hash];if(t)location.replace(t);})();</script>
 </head>
 <body>
 <a class="skiplink" href="#main">Skip to content</a>
@@ -34,9 +35,9 @@
 <nav>
   <a class="mark" href="#top" aria-label="Tony Joe Morales, home">TJM</a>
   <ul>
-    <li><a href="#work">Web design</a></li>
-    <li><a href="#games">Learning games</a></li>
-    <li><a href="#gamedev">Game dev</a></li>
+    <li><a href="web-design/">Web design</a></li>
+    <li><a href="learning-games/">Learning games</a></li>
+    <li><a href="game-development/">Game dev</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="about/">About</a></li>
     <li><a class="nav-cta" href="#contact">Contact</a></li>
@@ -53,180 +54,45 @@
   <div class="meta">
     <p><strong>I make complex things clear.</strong> Websites for universities and nonprofits, classroom games for real high school courses, and 3D games in Unreal Engine, built with AI-assisted workflows.</p>
     <div class="links">
-      <a href="#work">View web design &darr;</a>
-      <a href="#games">Play a free lesson &darr;</a>
+      <a href="#work">Start the tour &darr;</a>
+      <a href="learning-games/#the-games">Play a free lesson &rarr;</a>
     </div>
   </div>
 </header>
 
-<section class="stack" id="work" data-rail="Web design">
-  <div class="kicker"><span>Web design</span><span>Selected case studies, 2024 to 2026</span></div>
-
-  <div class="stackgrid">
-    <a class="stackcard" href="band-of-the-hills/" style="--c:var(--lime-ink)">
-      <div class="sc-media">
-        <img src="assets/card-band.jpg" alt="Band of the Hills homepage" loading="lazy">
-        <span class="sc-num">01 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Information architecture &bull; Interaction design &bull; Stakeholder workshops</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>Band of the Hills</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="vrdeca/" style="--c:var(--steel-soft)">
-      <div class="sc-media">
-        <img src="assets/card-vrdeca.jpg" alt="Vista Ridge DECA homepage" loading="lazy">
-        <span class="sc-num">02 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Data visualization &bull; Audience research &bull; Content strategy</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>Vista Ridge DECA</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="umb-graduate/" style="--c:var(--steel-soft)">
-      <div class="sc-media">
-        <img src="assets/card-umb.jpg" alt="UMB School of Graduate Studies homepage" loading="lazy">
-        <span class="sc-num">03 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Information architecture &bull; UX research &bull; Content strategy</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>UMB School of Graduate Studies</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="one-house/" style="--c:var(--steel-soft)">
-      <div class="sc-media">
-        <img src="assets/card-one-house.jpg" alt="One House At A Time homepage" loading="lazy">
-        <span class="sc-num">04 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">UX research &bull; Interaction design &bull; Process design</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>One House At A Time</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="baltimore-collegetown/" style="--c:var(--rose)">
-      <div class="sc-media">
-        <img src="assets/card-collegetown.jpg" alt="Baltimore Collegetown homepage" loading="lazy">
-        <span class="sc-num">05 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Audience segmentation &bull; Information architecture &bull; Stakeholder workshops</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>Baltimore Collegetown</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="cccc/" style="--c:var(--steel-soft)">
-      <div class="sc-media">
-        <img src="assets/card-cccc.jpg" alt="Central Carolina Community College homepage" loading="lazy">
-        <span class="sc-num">06 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Information architecture &bull; Content strategy &bull; Wayfinding design</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>Central Carolina Community College</h3>
-      </div>
-    </a>
-
-    <a class="stackcard" href="jqi-rqs/" style="--c:var(--amber-ink)">
-      <div class="sc-media">
-        <img src="assets/card-jqi-rqs.jpg" alt="JQI and RQS homepage" loading="lazy">
-        <span class="sc-num">07 <i>/ 07</i></span>
-      </div>
-      <div class="sc-body">
-        <p class="sc-tags">Design systems &bull; Brand differentiation &bull; Component libraries</p>
-        <h3 class="sc-title"><span class="sc-arrow" aria-hidden="true">&rarr;</span>JQI &amp; RQS</h3>
-      </div>
-    </a>
-  </div>
-</section>
-
-<section class="games" id="games" data-rail="Learning games">
-  <div class="kicker"><span>Learning games</span><span>One free lesson each</span></div>
-  <h2 class="sec-head reveal">Three learning games. Play a lesson free.</h2>
-  <p class="sec-lede reveal">Cybersecurity, Java and personal finance, built for real high school courses. Each free lesson plays in your browser, no install or account.</p>
-
-  <div class="gamegrid">
-    <article class="gamecard reveal" data-product="lock-it-down" style="--c:var(--steel)">
-      <a class="gc-media" href="play/lock-it-down/" aria-label="Play the free Lock It Down lesson">
-        <img src="assets/games/lid-boss.jpg" alt="Lock It Down boss round: a ten-in-a-row combo while sorting log findings" loading="lazy" onerror="this.parentNode.classList.add('noimg')">
-        <img class="gc-inset" src="assets/games/lid-desktop.jpg" alt="The Lock It Down desktop: terminal, voicemail player, task list and phone" loading="lazy">
-        <span class="gc-badge">Free lesson</span>
-      </a>
-      <p class="sc-tags">Cybersecurity &bull; Real Linux terminal &bull; Browser</p>
-      <h3 class="gc-title">Lock It Down: A Cyber Adventure</h3>
-      <p class="gc-text">Each lesson ends in a mission on a real Linux terminal, using real commands.</p>
-      <div class="gc-actions">
-        <a class="btn btn-primary" href="play/lock-it-down/">Play the free lesson</a>
-        <a class="btn btn-secondary" data-buy href="mailto:tonyjoemorales@gmail.com?subject=Notify%20me%3A%20Lock%20It%20Down">Get notified</a>
-      </div>
-      <p class="gc-note" data-buy-note>Sales open in 2027. Each purchase includes a license key for that edition, emailed with the download link.</p>
-    </article>
-
-    <article class="gamecard reveal" data-product="station-zero" style="--c:var(--gold-deep)">
-      <a class="gc-media" href="play/station-zero/" aria-label="Play the free Station Zero mission">
-        <img src="assets/games/sz-story.jpg" alt="Station Zero story scene: VELA, the station AI, talks to Cadet Ada in the reactor hall" loading="lazy" onerror="this.parentNode.classList.add('noimg')">
-        <img class="gc-inset" src="assets/games/sz-mission.jpg" alt="A Station Zero mission: the task, the Java editor and the console" loading="lazy">
-        <span class="gc-badge">Free mission</span>
-      </a>
-      <p class="sc-tags">Computer Science I &bull; 65 missions &bull; Browser and Windows</p>
-      <h3 class="gc-title">Station Zero: A Java Adventure</h3>
-      <p class="gc-text">A space-station story where every mission teaches one Java idea with code that really runs.</p>
-      <div class="gc-actions">
-        <a class="btn btn-primary" href="play/station-zero/">Play the first mission</a>
-        <a class="btn btn-secondary" data-buy href="mailto:tonyjoemorales@gmail.com?subject=Notify%20me%3A%20Station%20Zero">Get notified</a>
-      </div>
-      <p class="gc-note" data-buy-note>Sales open in 2027. Each purchase includes a license key for that edition, emailed with the download link.</p>
-    </article>
-
-    <article class="gamecard reveal" data-product="paycheck-to-penthouse" style="--c:var(--steel)">
-      <a class="gc-media" href="play/paycheck-to-penthouse/" aria-label="Play the free Paycheck to Penthouse lesson">
-        <img src="assets/games/ptp-room.jpg" alt="Paycheck to Penthouse: the isometric apartment with the phone open to its apps" loading="lazy" onerror="this.parentNode.classList.add('noimg')">
-        <img class="gc-inset" src="assets/games/ptp-choice.jpg" alt="A money choice in the lesson" loading="lazy">
-        <span class="gc-badge">Free lesson</span>
-      </a>
-      <p class="sc-tags">Money Matters &bull; Life sim &bull; In development</p>
-      <h3 class="gc-title">Paycheck to Penthouse</h3>
-      <p class="gc-text">Personal finance as a life sim: a room, a phone full of apps, real money choices and 13 arcade games.</p>
-      <div class="gc-actions">
-        <a class="btn btn-primary" href="play/paycheck-to-penthouse/">Play the free lesson</a>
-      </div>
-      <p class="gc-note">The full game is still in development.</p>
-    </article>
-  </div>
-
-  <div class="district reveal">
-    <h3 class="district-head">Buying for a school or district?</h3>
-    <div class="district-body">
-      <ul class="district-list">
-        <li><b>Quotes and purchase orders.</b> Tell me the courses, the campus and how many classrooms. I send a quote, then invoice against your purchase order.</li>
-        <li><b>One license key per edition.</b> Each purchase comes with a key for that school-year edition, emailed with the download link.</li>
-        <li><b>Vendor paperwork handled.</b> W-9, data privacy agreements and your district&rsquo;s vendor forms.</li>
-        <li><b>Try before you buy.</b> Every game has a free lesson above, no account needed.</li>
-      </ul>
-      <div class="district-cta">
-        <a class="btn btn-primary" href="mailto:tonyjoemorales@gmail.com?subject=Quote%20request%3A%20classroom%20games">Ask for a quote</a>
-        <p class="district-note">Sales open for the 2027&ndash;28 school year.</p>
-      </div>
+<section class="teaser" id="work" data-rail="Web design">
+  <div class="kicker"><span>01 Web design</span><span>7 case studies, 13 sites shipped</span></div>
+  <div class="tz-grid">
+    <div class="tz-text reveal">
+      <h2 class="sec-head">Websites people can find their way in.</h2>
+      <p class="sec-lede">Research-driven UX and information architecture for universities, nonprofits and community organizations, from discovery to accessible front-end code.</p>
+      <div class="tz-actions"><a class="btn btn-primary" href="web-design/">See the web design work</a></div>
     </div>
+    <a class="tz-pics reveal" href="web-design/" aria-label="See the web design work"><figure class="tz-pic tz-lead"><img src="assets/card-band.jpg" alt="Band of the Hills homepage" loading="lazy"></figure><figure class="tz-pic"><img src="assets/card-umb.jpg" alt="UMB School of Graduate Studies homepage" loading="lazy"></figure><figure class="tz-pic"><img src="assets/card-cccc.jpg" alt="Central Carolina Community College homepage" loading="lazy"></figure></a>
   </div>
 </section>
 
-<section class="gamedev" id="gamedev" data-rail="Game dev">
-  <div class="kicker"><span>Game development</span><span>Unreal Engine 5.9</span></div>
-  <h2 class="sec-head reveal">RUNTIME.</h2>
-  <p class="sec-lede reveal">A 3D game set on a college campus at night. You learn Java in an in-game terminal to find your way out.</p>
+<section class="teaser tz-flip" id="games" data-rail="Learning games">
+  <div class="kicker"><span>02 Learning games</span><span>Cybersecurity, Java, personal finance</span></div>
+  <div class="tz-grid">
+    <div class="tz-text reveal">
+      <h2 class="sec-head">Games that teach real courses.</h2>
+      <p class="sec-lede">Three classroom games built for high school courses, each with a free lesson you can play in your browser. Schools and districts can buy by purchase order.</p>
+      <div class="tz-actions"><a class="btn btn-primary" href="learning-games/">Explore the learning games</a><a class="btn btn-secondary" href="learning-games/#the-games">Play a free lesson</a></div>
+    </div>
+    <a class="tz-pics reveal" href="learning-games/" aria-label="Explore the learning games"><figure class="tz-pic tz-lead"><img src="assets/games/sz-story.jpg" alt="Station Zero story scene with VELA, the station AI" loading="lazy"></figure><figure class="tz-pic"><img src="assets/games/ptp-room.jpg" alt="Paycheck to Penthouse isometric apartment" loading="lazy"></figure><figure class="tz-pic"><img src="assets/games/lid-boss.jpg" alt="Lock It Down boss round" loading="lazy"></figure></a>
+  </div>
+</section>
 
-  <div class="gd-grid">
-    <figure class="gd gd-hero reveal"><img src="assets/gamedev/runtime-library.jpg" alt="RUNTIME: the college library at night, chandeliers lit, tall stained-glass windows" loading="lazy"></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-windows.jpg" alt="Stained-glass windows and chandeliers in the library" loading="lazy"></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-vault.jpg" alt="The library's ribbed vault ceiling" loading="lazy"></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-gallery.jpg" alt="A dim library gallery with reading lamps" loading="lazy"></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-terminal.jpg" alt="RUNTIME's in-game terminal walking a player through a Java program line by line" loading="lazy"><figcaption>The terminal reads Java with the player, one line at a time</figcaption></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-stair.jpg" alt="A library stair landing with an exit sign" loading="lazy"></figure>
-    <figure class="gd reveal"><img src="assets/gamedev/runtime-cage.jpg" alt="A wire cage door in the basement" loading="lazy"></figure>
-    <figure class="gd gd-hero reveal"><img src="assets/gamedev/runtime-basement.jpg" alt="The flooded basement archive, lit from the far end" loading="lazy"><figcaption>The basement archive, where the boss waits</figcaption></figure>
+<section class="teaser" id="gamedev" data-rail="Games in development">
+  <div class="kicker"><span>03 Games in development</span><span>Unreal Engine 5.9</span></div>
+  <div class="tz-grid">
+    <div class="tz-text reveal">
+      <h2 class="sec-head">RUNTIME. A 3D game in the works.</h2>
+      <p class="sec-lede">A college campus at night, a library you explore and a terminal where you learn Java to find your way out.</p>
+      <div class="tz-actions"><a class="btn btn-primary" href="game-development/">See the game in development</a></div>
+    </div>
+    <a class="tz-pics reveal" href="game-development/" aria-label="See the game in development"><figure class="tz-pic tz-lead"><img src="assets/gamedev/runtime-library.jpg" alt="RUNTIME library at night" loading="lazy"></figure><figure class="tz-pic"><img src="assets/gamedev/runtime-vault.jpg" alt="Library vault ceiling" loading="lazy"></figure><figure class="tz-pic"><img src="assets/gamedev/runtime-terminal.jpg" alt="RUNTIME in-game Java terminal" loading="lazy"></figure></a>
   </div>
 </section>
 
@@ -239,10 +105,10 @@
     </div>
   </div>
   <ol class="flow reveal">
-    <li><b>Research and structure.</b> Audience, goals and information architecture first.</li>
-    <li><b>Build with AI agents.</b> Claude Code agents draft, build and test in parallel while I direct and review.</li>
-    <li><b>Check against the real thing.</b> Automated playtests, accessibility checks and side-by-side review against real reference.</li>
-    <li><b>Ship and write it down.</b> Every build leaves a playbook, so the next one starts faster.</li>
+    <li><b>Research and structure</b> Audience, goals and information architecture first.</li>
+    <li><b>Build with AI agents</b> Claude Code agents draft, build and test in parallel while I direct and review.</li>
+    <li><b>Check against the real thing</b> Automated playtests, accessibility checks and side-by-side review against real reference.</li>
+    <li><b>Ship and write it down</b> Every build leaves a playbook, so the next one starts faster.</li>
   </ol>
   <div class="skill-cols">
     <div>
@@ -270,24 +136,6 @@
   </div>
 </section>
 
-<section class="clients reveal" id="shipped" data-rail="Shipped">
-  <div class="kicker"><span>Sites I&rsquo;ve shipped</span><span>13 sites, UX copy throughout</span></div>
-  <ul>
-    <li><a href="https://graduate.umaryland.edu/" target="_blank" rel="noopener"><span class="cname">University of Maryland, Baltimore</span><span class="csec">Information architecture, layout, program search</span></a></li>
-    <li><a href="https://commencement.jhu.edu/" target="_blank" rel="noopener"><span class="cname">Johns Hopkins University</span><span class="csec">Information architecture</span></a></li>
-    <li><a href="https://finearts.howard.edu/" target="_blank" rel="noopener"><span class="cname">Howard University</span><span class="csec">Information architecture, layout</span></a></li>
-    <li><a href="https://asia.si.edu/" target="_blank" rel="noopener"><span class="cname">Smithsonian</span><span class="csec">CMS content migration</span></a></li>
-    <li><a href="https://brookespublishing.com/" target="_blank" rel="noopener"><span class="cname">Brookes Publishing</span><span class="csec">Information architecture, homepage</span></a></li>
-    <li><a href="https://jqi.umd.edu/" target="_blank" rel="noopener"><span class="cname">Joint Quantum Institute</span><span class="csec">Information architecture, design library, hero</span></a></li>
-    <li><a href="https://rqs.umd.edu/" target="_blank" rel="noopener"><span class="cname">NSF RQS</span><span class="csec">Shared design library, distinct hero</span></a></li>
-    <li><a href="https://wssda.org/" target="_blank" rel="noopener"><span class="cname">WSSDA</span><span class="csec">Information architecture, homepage</span></a></li>
-    <li><a href="https://www.cccc.edu/" target="_blank" rel="noopener"><span class="cname">Central Carolina Community College</span><span class="csec">Information architecture, program search</span></a></li>
-    <li><a href="https://compassgroup.com/" target="_blank" rel="noopener"><span class="cname">Compass</span><span class="csec">Information architecture restructure</span></a></li>
-    <li><a href="https://www.onehousebaltimore.org/" target="_blank" rel="noopener"><span class="cname">Baltimore&#x27;s One House At A Time</span><span class="csec">Information architecture, search, login</span></a></li>
-    <li><a href="https://baltimorecollegetown.org/" target="_blank" rel="noopener"><span class="cname">Baltimore Collegetown</span><span class="csec">Information architecture, audience spaces, transit hub</span></a></li>
-    <li><a href="https://bandofthehills.org/" target="_blank" rel="noopener"><span class="cname">Band of the Hills</span><span class="csec">Information architecture, homepage, events, login</span></a></li>
-  </ul>
-</section>
 
 <section class="about-intro reveal fly" id="about">
   <div class="collage" aria-hidden="true">
@@ -366,9 +214,6 @@
 <script src="assets/main.js?v=1785799069"></script>
 <script src="assets/vortex.js?v=1785817321"></script>
 <script src="assets/flowfield.js?v=1785801000" defer></script>
-<script src="assets/stack.js?v=1785820404" defer></script>
 <script src="assets/quotes.js" defer></script>
-<script src="assets/store-config.js?v=20261222"></script>
-<script src="assets/store.js?v=20261222"></script>
 </body>
 </html>

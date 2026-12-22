@@ -76,3 +76,19 @@
 .district-note{font-size:13px;color:color-mix(in srgb,var(--paper) 60%,transparent)}
 .district .btn:focus-visible{outline-color:var(--paper)}
 @media(max-width:900px){.district-body{grid-template-columns:1fr}.district-list{grid-template-columns:1fr}}
+
+/* homepage teasers: one band per area, leading into its page */
+.teaser{border-top:1px solid var(--ink-12)}
+.tz-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);align-items:center}
+.tz-flip .tz-text{order:2}
+.tz-text .sec-head{font-size:clamp(30px,3.8vw,60px);max-width:none}
+.tz-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,4vh,40px)}
+.tz-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
+.tz-pic{margin:0}
+.tz-pic img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:16px;background:var(--ink);transition:transform .5s var(--ease)}
+.tz-lead{grid-column:1/-1}
+.tz-lead img{aspect-ratio:16/8}
+.tz-pics:hover .tz-lead img,.tz-pics:focus-visible .tz-lead img{transform:scale(1.015)}
+.tz-pics:focus-visible{outline:2px solid var(--ink);outline-offset:6px;border-radius:16px}
+@media(max-width:900px){.tz-grid{grid-template-columns:1fr}.tz-flip .tz-text{order:0}}
+@media(prefers-reduced-motion:reduce){.tz-pic img{transition:none}}

@@ -711,5 +711,5 @@ html.xfading.xfaded::before{opacity:0}
 @media(max-width:480px){.sc-title{font-size:clamp(23px,7vw,30px)}}
 
 /* phones: keep the nav to one line now that it has more links */
-@media(max-width:760px){nav ul li:has(>a[href$="#gamedev"]),nav ul li:has(>a[href$="#skills"]){display:none}}
-@media(max-width:420px){nav ul li:has(>a[href$="#games"]){display:none}}
+@media(max-width:900px){nav ul li:has(>a[href$="game-development/"]),nav ul li:has(>a[href$="#skills"]),nav ul li:has(>a[href$=".pdf"]){display:none}}
+@media(max-width:480px){nav ul li:has(>a:not([aria-current]):not(.nav-cta):not([href$="learning-games/"])){display:none}nav ul:has(a[aria-current]) li:has(>a[href$="learning-games/"]){display:none}}
