@@ -188,3 +188,9 @@ html.on-reel.nav-open .nav-burger,html.on-reel.nav-open nav .mark{text-shadow:no
 html.on-reel.nav-open .theme-toggle{filter:none}
 .hero-reel h1{margin-bottom:clamp(4px,1.2vh,14px)}
 @media(max-width:900px){.hero-inner{row-gap:20px}}
+/* reel control: small round icon button, bottom right, no words */
+.reel-toggle{width:40px;height:40px;padding:0;gap:0;justify-content:center;border-radius:50%;top:auto;bottom:clamp(16px,3vh,32px);right:var(--gutter)}
+.reel-toggle .rt-icon{font-size:11px;line-height:1}
+.reel-toggle .rt-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:760px){.reel-toggle{top:auto;bottom:16px;right:16px;width:36px;height:36px;padding:0}}
+@media(max-width:760px){.hero-reel .hero-inner{padding-bottom:68px}}
