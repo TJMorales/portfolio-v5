@@ -1,3 +1,22 @@
+/* header hides on scroll down, returns on scroll up; solid once off the top */
+(function(){
+  var nav = document.querySelector('nav'); if(!nav) return;
+  var h = document.documentElement, last = window.scrollY, ticking = false;
+  function update(){
+    ticking = false;
+    var y = Math.max(0, window.scrollY), dy = y - last;
+    h.classList.toggle('nav-solid', y > 40);
+    if (h.classList.contains('nav-open') || nav.contains(document.activeElement) && document.activeElement !== document.body) { h.classList.remove('nav-hidden'); last = y; return; }
+    if (y < 80) h.classList.remove('nav-hidden');
+    else if (dy > 6) h.classList.add('nav-hidden');
+    else if (dy < -6) h.classList.remove('nav-hidden');
+    if (Math.abs(dy) > 6 || y < 80) last = y;
+  }
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, {passive:true});
+  nav.addEventListener('focusin', function(){ h.classList.remove('nav-hidden'); });
+  update();
+})();
+
 /* mobile menu */
 (function(){
   var nav = document.querySelector('nav'), ul = nav && nav.querySelector('ul'); if(!ul) return;

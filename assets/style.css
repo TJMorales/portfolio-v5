@@ -736,3 +736,10 @@ html.xfading.xfaded::before{opacity:0}
   html.nav-open{overflow:hidden}
 }
 @media(max-width:960px) and (prefers-reduced-motion:reduce){.nav-burger i::before,.nav-burger i::after{transition:none}}
+/* header: hide on scroll down, show on scroll up */
+nav{transition:transform .35s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease),padding .3s var(--ease),opacity .9s ease}
+html.nav-hidden nav{transform:translateY(-105%)}
+html.nav-solid nav{background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--ink-12);padding-top:14px;padding-bottom:14px}
+html.nav-solid.on-reel nav{background:rgba(14,16,23,.55);box-shadow:0 1px 0 rgba(248,247,244,.1)}
+html.nav-open nav{transform:none;background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(prefers-reduced-motion:reduce){nav{transition:opacity .2s linear}}
