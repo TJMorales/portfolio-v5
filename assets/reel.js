@@ -29,9 +29,14 @@
   v.addEventListener('ended', function(){ if (!userPaused){ v.currentTime = 0; play(); } });
   new IntersectionObserver(function(es){
     es.forEach(function(e){
-      h.classList.toggle('on-reel', e.isIntersecting && e.boundingClientRect.bottom > 70);
       if (userPaused) return;
       if (e.isIntersecting) play(); else v.pause();
     });
   }, {threshold:[0, 0.02]}).observe(hero);
+  /* header sits over the video while the hero is under it; checked on every scroll so the top state always comes back */
+  var tk = false;
+  function onReel(){ tk = false; h.classList.toggle('on-reel', hero.getBoundingClientRect().bottom > 70); }
+  window.addEventListener('scroll', function(){ if(!tk){ tk = true; requestAnimationFrame(onReel); } }, {passive:true});
+  window.addEventListener('resize', onReel);
+  onReel();
 })();

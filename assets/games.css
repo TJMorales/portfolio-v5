@@ -202,3 +202,6 @@ html.on-reel.nav-open .theme-toggle{filter:none}
 @media(max-width:900px){.tz-flip .tz-grid{grid-template-columns:1fr}}
 .tz-flip .tz-text .sec-head{font-size:clamp(24px,2.7vw,52px)}
 @media(max-width:900px){.tz-flip .tz-text .sec-head{font-size:clamp(30px,7vw,60px)}}
+/* header over the reel: dark glass at the top too, so it never gets lost in the video */
+html.on-reel:not(.nav-open) nav{background:rgba(14,16,23,.42);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 rgba(248,247,244,.1)}
+html.nav-solid.on-reel:not(.nav-open) nav{background:rgba(14,16,23,.55)}
