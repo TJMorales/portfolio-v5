@@ -770,7 +770,7 @@ html.nav-open nav{transform:none;background:transparent;box-shadow:none;-webkit-
 /* Impact numbers scale to their own column so "$1.78M" never spills (2026-12-23) */
 .impact-stats > div{container-type:inline-size;min-width:0}
 .impact-stats b{font-size:min(clamp(46px,8vw,132px),17cqi)}
-.home-impact .impact-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,56px)}
+.home-impact .impact-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,56px)}
 .home-impact .impact-stats b{font-size:min(88px,17cqi)}
-@media(max-width:900px){.home-impact .impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.home-impact .impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.home-impact .impact-stats > div:first-child{grid-column:1/-1}}
 @media(max-width:420px){.home-impact .impact-stats{column-gap:18px}}
