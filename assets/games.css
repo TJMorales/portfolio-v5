@@ -90,7 +90,7 @@
 .tz-lead img{aspect-ratio:16/8}
 .tz-pics:hover .tz-lead img,.tz-pics:focus-visible .tz-lead img{transform:scale(1.015)}
 .tz-pics:focus-visible{outline:2px solid var(--ink);outline-offset:6px;border-radius:16px}
-@media(max-width:900px){.tz-grid{grid-template-columns:1fr}.tz-flip .tz-text{order:0}}
+@media(max-width:900px){.tz-grid{grid-template-columns:minmax(0,1fr)}.tz-flip .tz-text{order:0}}
 @media(prefers-reduced-motion:reduce){.tz-pic img{transition:none}}
 
 /* hero reel: full-bleed video of the work, brand lockup over it */
@@ -199,9 +199,14 @@ html.on-reel.nav-open .theme-toggle{filter:none}
 .gc-teks-tag{flex:none;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.16em;padding:3px 7px;border:1px solid var(--ink-30);border-radius:4px;color:var(--ink)}
 .hero-reel h1 .mark-xl{color:#F7F1E7}
 .tz-flip .tz-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-@media(max-width:900px){.tz-flip .tz-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.tz-flip .tz-grid{grid-template-columns:minmax(0,1fr)}}
 .tz-flip .tz-text .sec-head{font-size:clamp(24px,2.7vw,52px)}
 @media(max-width:900px){.tz-flip .tz-text .sec-head{font-size:clamp(30px,7vw,60px)}}
 /* header over the reel: dark glass at the top too, so it never gets lost in the video */
 html.on-reel:not(.nav-open) nav{background:rgba(14,16,23,.26);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:none}
 html.nav-solid.on-reel:not(.nav-open) nav{background:rgba(14,16,23,.36);box-shadow:none}
+/* Phone: wide display face, keep teaser heads inside the gutter (2026-12-23) */
+@media(max-width:900px){.tz-text .sec-head,.tz-flip .tz-text .sec-head{font-size:clamp(22px,7.2vw,60px);overflow-wrap:break-word}}
+/* Phone: inset screenshot stays inside the gutter; district heading wraps (2026-12-23) */
+@media(max-width:600px){.gc-inset{right:6px;bottom:-44px;width:58%!important;transform:rotate(2deg)!important}.gc-media{margin-bottom:64px}}
+@media(max-width:600px){.district-head{font-size:clamp(20px,6.4vw,40px);max-width:none;overflow-wrap:break-word}}
