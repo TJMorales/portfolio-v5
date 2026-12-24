@@ -110,16 +110,20 @@
   /* impact stats count up when they land */
   function countUp(el){
     var raw = el.getAttribute('data-val');
-    var m = raw.match(/^(\d+(?:\.\d+)?)(.*)$/);
+    /* optional prefix ($), number with optional commas, then suffix (%, K, ×) */
+    var m = raw.match(/^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$/);
     if (!m) { el.textContent = raw; return; }
-    var target = parseFloat(m[1]), suffix = m[2];
-    var dec = (m[1].split('.')[1] || '').length;
+    var prefix = m[1], num = m[2].replace(/,/g, ''), suffix = m[3], commas = m[2].indexOf(',') > -1;
+    var target = parseFloat(num);
+    var dec = (num.split('.')[1] || '').length;
     var t0 = null;
     function tick(t){
       if (!t0) t0 = t;
       var p = Math.min(1, (t - t0) / 1200);
       var e = 1 - Math.pow(1 - p, 3);
-      el.textContent = (target * e).toFixed(dec) + suffix;
+      var n = (target * e).toFixed(dec);
+      if (commas) n = Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      el.textContent = prefix + n + suffix;
       if (p < 1) requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
